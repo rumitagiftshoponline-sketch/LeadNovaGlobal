@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeadNova Global | B2B Lead Generation & Virtual Assistant Agency</title>
+    <meta name="description" content="LeadNova Global helps businesses in the US, UK, Canada, and Australia identify potential customers through targeted B2B lead generation, LinkedIn research, web research, and accurate data collection.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#101A35',
+                        brandBlue: '#2878F0',
+                        brandPurple: '#713BDE',
+                        lightBg: '#F5F7FF',
+                        bodyText: '#26324A',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 30px -5px rgba(16, 26, 53, 0.06)',
+                        'card': '0 4px 20px -2px rgba(40, 120, 240, 0.08)',
+                        'glow': '0 10px 35px -5px rgba(113, 59, 222, 0.25)',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            color: #26324A;
+            background-color: #FFFFFF;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: #101A35;
+        }
+        .gradient-primary {
+            background: linear-gradient(135deg, #2878F0 0%, #713BDE 100%);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #2878F0 0%, #713BDE 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-bg {
+            background: radial-gradient(circle at 85% 20%, rgba(113, 59, 222, 0.09) 0%, transparent 45%),
+                        radial-gradient(circle at 15% 60%, rgba(40, 120, 240, 0.08) 0%, transparent 50%),
+                        #F5F7FF;
+        }
+        .card-hover {
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 36px -8px rgba(16, 26, 53, 0.12);
+            border-color: rgba(40, 120, 240, 0.35);
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background: linear-gradient(90deg, #2878F0, #713BDE);
+            transition: width 0.25s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brandBlue selection:text-white">
+
+    <!-- Sticky Responsive Header -->
+    <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/70 transition-shadow duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group focus:outline-none" aria-label="LeadNova Global Home">
+                    <div class="w-10 h-10 rounded-xl gradient-primary flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                            <polyline points="2 17 12 22 22 17"></polyline>
+                            <polyline points="2 12 12 17 22 12"></polyline>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-heading font-extrabold text-xl tracking-tight text-navy leading-none">
+                            LeadNova <span class="gradient-text">Global</span>
+                        </span>
+                        <span class="text-[11px] font-medium text-slate-500 tracking-wider uppercase mt-0.5">B2B Research & Data</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-8" aria-label="Main Navigation">
+                    <a href="#home" class="nav-link text-sm font-medium text-navy hover:text-brandBlue transition-colors">Home</a>
+                    <a href="#services" class="nav-link text-sm font-medium text-navy hover:text-brandBlue transition-colors">Services</a>
+                    <a href="#portfolio" class="nav-link text-sm font-medium text-navy hover:text-brandBlue transition-colors">Portfolio</a>
+                    <a href="#about" class="nav-link text-sm font-medium text-navy hover:text-brandBlue transition-colors">About Us</a>
+                    <a href="#process" class="nav-link text-sm font-medium text-navy hover:text-brandBlue transition-colors">Our Process</a>
+                    <a href="#contact" class="nav-link text-sm font-medium text-navy hover:text-brandBlue transition-colors">Contact</a>
+                </nav>
+
+                <!-- Desktop CTA -->
+                <div class="hidden lg:flex items-center">
+                    <a href="#contact" class="gradient-primary text-white text-sm font-semibold px-6 py-3 rounded-xl shadow-glow hover:opacity-95 transition-all inline-flex items-center gap-2">
+                        <span>Get a Free Quote</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <div class="flex lg:hidden">
+                    <button id="mobile-menu-btn" type="button" class="p-2.5 rounded-xl text-navy hover:bg-lightBg focus:outline-none focus:ring-2 focus:ring-brandBlue" aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle Menu">
+                        <svg id="icon-open" class="w-6 h-6 block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                        <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+            <a href="#home" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-base font-medium text-navy hover:bg-lightBg hover:text-brandBlue">Home</a>
+            <a href="#services" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-base font-medium text-navy hover:bg-lightBg hover:text-brandBlue">Services</a>
+            <a href="#portfolio" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-base font-medium text-navy hover:bg-lightBg hover:text-brandBlue">Portfolio</a>
+            <a href="#about" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-base font-medium text-navy hover:bg-lightBg hover:text-brandBlue">About Us</a>
+            <a href="#process" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-base font-medium text-navy hover:bg-lightBg hover:text-brandBlue">Our Process</a>
+            <a href="#contact" class="mobile-nav-link block px-4 py-2.5 rounded-lg text-base font-medium text-navy hover:bg-lightBg hover:text-brandBlue">Contact</a>
+            <div class="pt-3 px-2">
+                <a href="#contact" class="mobile-nav-link block w-full text-center gradient-primary text-white font-semibold py-3 rounded-xl shadow-md">
+                    Get a Free Quote
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 4. Hero Section -->
+        <section id="home" class="hero-bg pt-14 pb-20 lg:pt-20 lg:pb-28 border-b border-slate-200/60">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                    
+                    <!-- Left Column: Copy & CTAs -->
+                    <div class="lg:col-span-6 space-y-6">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-brandBlue/20 shadow-sm">
+                            <span class="w-2 h-2 rounded-full bg-brandBlue"></span>
+                            <span class="text-xs font-semibold text-navy tracking-wide uppercase">B2B Lead Generation & Virtual Assistant Agency</span>
+                        </div>
+
+                        <h1 class="font-heading text-4xl sm:text-5xl lg:text-[54px] font-extrabold text-navy leading-[1.14] tracking-tight">
+                            Find the Right Leads. <span class="gradient-text">Grow Your Business.</span>
+                        </h1>
+
+                        <p class="text-base sm:text-lg text-bodyText/90 leading-relaxed max-w-xl">
+                            We help businesses identify potential customers through targeted B2B lead generation, LinkedIn research, web research, and accurate data collection.
+                        </p>
+
+                        <!-- CTA Buttons -->
+                        <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                            <a href="#contact" class="gradient-primary text-white font-semibold px-7 py-4 rounded-xl shadow-glow hover:opacity-95 transition-all text-center inline-flex items-center justify-center gap-2">
+                                <span>Get a Free Quote</span>
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                                </svg>
+                            </a>
+                            <a href="#services" class="bg-white text-navy border border-slate-200 hover:border-brandBlue font-semibold px-7 py-4 rounded-xl shadow-sm hover:bg-slate-50 transition-all text-center inline-flex items-center justify-center gap-2">
+                                <span>Explore Our Services</span>
+                            </a>
+                        </div>
+
+                        <!-- Target Markets Pill Strip -->
+                        <div class="pt-4 border-t border-slate-200/80">
+                            <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2.5">Serving International Markets</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-white border border-slate-200/80 text-xs font-medium text-navy">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brandBlue"></span> United States
+                                </span>
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-white border border-slate-200/80 text-xs font-medium text-navy">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brandPurple"></span> United Kingdom
+                                </span>
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-white border border-slate-200/80 text-xs font-medium text-navy">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brandBlue"></span> Canada
+                                </span>
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-white border border-slate-200/80 text-xs font-medium text-navy">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brandPurple"></span> Australia
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: SaaS Lead Research & Analytics Dashboard Visual -->
+                    <div class="lg:col-span-6">
+                        <div class="relative bg-white rounded-2xl border border-slate-200/90 shadow-soft p-5 sm:p-6">
+                            <!-- Top Window Controls -->
+                            <div class="flex items-center justify-between pb-4 mb-5 border-b border-slate-100">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-3 h-3 rounded-full bg-rose-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-emerald-400"></span>
+                                    <span class="ml-2 text-xs font-semibold text-slate-500">LeadNova Research Workspace</span>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-md bg-lightBg text-brandBlue text-[11px] font-semibold">Sample Interface</span>
+                            </div>
+
+                            <!-- Analytics & Pipeline Growth Bar -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-5">
+                                <!-- Business Data Analytics Card -->
+                                <div class="bg-lightBg/80 rounded-xl p-4 border border-slate-200/60">
+                                    <div class="flex items-center justify-between mb-2">
+                                        <span class="text-xs font-semibold text-slate-500">Research Segmentation</span>
+                                        <span class="text-xs font-bold text-brandBlue">B2B Targets</span>
+                                    </div>
+                                    <div class="space-y-2.5 mt-3">
+                                        <div>
+                                            <div class="flex justify-between text-[11px] font-medium text-navy mb-1">
+                                                <span>Founders & CEOs</span>
+                                                <span>Decision Makers</span>
+                                            </div>
+                                            <div class="w-full h-2 bg-white rounded-full overflow-hidden">
+                                                <div class="h-full gradient-primary rounded-full" style="width: 82%"></div>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="flex justify-between text-[11px] font-medium text-navy mb-1">
+                                                <span>Real Estate & Agencies</span>
+                                                <span>Industry Filter</span>
+                                            </div>
+                                            <div class="w-full h-2 bg-white rounded-full overflow-hidden">
+                                                <div class="h-full bg-brandBlue rounded-full" style="width: 68%"></div>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="flex justify-between text-[11px] font-medium text-navy mb-1">
+                                                <span>SMBs & Consultants</span>
+                                                <span>Geo-Targeted</span>
+                                            </div>
+                                            <div class="w-full h-2 bg-white rounded-full overflow-hidden">
+                                                <div class="h-full bg-brandPurple rounded-full" style="width: 74%"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Growth Chart Visual -->
+                                <div class="bg-navy rounded-xl p-4 text-white flex flex-col justify-between">
+                                    <div>
+                                        <div class="flex items-center justify-between">
+                                            <span class="text-xs font-medium text-slate-300">Prospect Pipeline Flow</span>
+                                            <svg class="w-4 h-4 text-brandBlue" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+                                            </svg>
+                                        </div>
+                                        <p class="text-sm font-heading font-bold text-white mt-1">Structured Outreach Ready</p>
+                                    </div>
+                                    <!-- SVG Bar/Line Chart -->
+                                    <div class="mt-4 pt-2">
+                                        <svg class="w-full h-20" viewBox="0 0 220 70" fill="none">
+                                            <rect x="10" y="42" width="22" height="24" rx="4" fill="#2878F0" fill-opacity="0.45"/>
+                                            <rect x="44" y="34" width="22" height="32" rx="4" fill="#2878F0" fill-opacity="0.65"/>
+                                            <rect x="78" y="28" width="22" height="38" rx="4" fill="#2878F0" fill-opacity="0.85"/>
+                                            <rect x="112" y="20" width="22" height="46" rx="4" fill="#713BDE" fill-opacity="0.75"/>
+                                            <rect x="146" y="12" width="22" height="54" rx="4" fill="#713BDE" fill-opacity="0.9"/>
+                                            <rect x="180" y="4" width="22" height="62" rx="4" fill="url(#barGrad)"/>
+                                            <defs>
+                                                <linearGradient id="barGrad" x1="180" y1="4" x2="202" y2="66" gradientUnits="userSpaceOnUse">
+                                                    <stop stop-color="#2878F0"/>
+                                                    <stop offset="1" stop-color="#713BDE"/>
+                                                </linearGradient>
+                                            </defs>
+                                        </svg>
+                                        <div class="flex justify-between text-[10px] text-slate-400 px-1 mt-1">
+                                            <span>Sourcing</span>
+                                            <span>Filtering</span>
+                                            <span>Verification</span>
+                                            <span>Excel Export</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Contact Database Preview Table -->
+                            <div class="rounded-xl border border-slate-200/80 overflow-hidden">
+                                <div class="bg-slate-50 px-4 py-2.5 border-b border-slate-200/80 flex items-center justify-between">
+                                    <span class="text-xs font-bold text-navy">Contact Database Preview (Demo Fields)</span>
+                                    <span class="text-[11px] font-medium text-brandPurple">CSV / XLSX Format</span>
+                                </div>
+                                <div class="overflow-x-auto">
+                                    <table class="w-full text-left text-xs">
+                                        <thead>
+                                            <tr class="border-b border-slate-100 text-slate-500 bg-white">
+                                                <th class="py-2.5 px-3 font-semibold">Contact Name</th>
+                                                <th class="py-2.5 px-3 font-semibold">Role</th>
+                                                <th class="py-2.5 px-3 font-semibold">Market</th>
+                                                <th class="py-2.5 px-3 font-semibold">Status</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody class="divide-y divide-slate-100 bg-white">
+                                            <tr>
+                                                <td class="py-2.5 px-3 font-medium text-navy">Sample Executive A</td>
+                                                <td class="py-2.5 px-3 text-slate-600">Founder & CEO</td>
+                                                <td class="py-2.5 px-3 text-slate-600">United States</td>
+                                                <td class="py-2.5 px-3"><span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-blue-50 text-brandBlue">Formatted</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="py-2.5 px-3 font-medium text-navy">Sample Director B</td>
+                                                <td class="py-2.5 px-3 text-slate-600">Managing Partner</td>
+                                                <td class="py-2.5 px-3 text-slate-600">United Kingdom</td>
+                                                <td class="py-2.5 px-3"><span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-purple-50 text-brandPurple">Checked</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td class="py-2.5 px-3 font-medium text-navy">Sample Broker C</td>
+                                                <td class="py-2.5 px-3 text-slate-600">Principal Broker</td>
+                                                <td class="py-2.5 px-3 text-slate-600">Canada / AU</td>
+                                                <td class="py-2.5 px-3"><span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-blue-50 text-brandBlue">Ready</span></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Services Preview -->
+        <section id="services" class="py-20 lg:py-28 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Section Header -->
+                <div class="max-w-3xl mx-auto text-center mb-16">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-lightBg text-brandBlue text-xs font-bold uppercase tracking-wider mb-3">Our Core Capabilities</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy tracking-tight mb-4">
+                        Targeted B2B Research & Data Services
+                    </h2>
+                    <p class="text-base text-bodyText/85 leading-relaxed">
+                        Structured prospect research, clean spreadsheets, and dependable virtual assistance designed for founders, agencies, and growing teams.
+                    </p>
+                </div>
+
+                <!-- 7 Service Cards Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                    
+                    <!-- Service 1 -->
+                    <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-card card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-lightBg text-brandBlue flex items-center justify-center mb-6">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-heading text-xl font-bold text-navy mb-3">1. B2B Lead Generation</h3>
+                            <p class="text-sm text-bodyText/85 leading-relaxed mb-6">
+                                Identify high-fit companies and decision-makers tailored to your ideal customer profile, industry niche, company size, and target geography.
+                            </p>
+                        </div>
+                        <button type="button" onclick="openServiceModal('B2B Lead Generation', 'We research and compile targeted lists of B2B companies and key decision-makers (Founders, CEOs, Directors, and Managers) aligned with your exact criteria across the US, UK, Canada, and Australia.', ['Company Name, Website & Industry', 'Decision-Maker Full Name & Job Title', 'Business Email & Company Phone', 'Company Location & Headcount Range'])" class="inline-flex items-center gap-1.5 text-sm font-semibold text-brandBlue hover:text-brandPurple transition-colors group">
+                            <span>Learn More</span>
+                            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-card card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-lightBg text-brandPurple flex items-center justify-center mb-6">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-heading text-xl font-bold text-navy mb-3">2. LinkedIn Lead Research</h3>
+                            <p class="text-sm text-bodyText/85 leading-relaxed mb-6">
+                                Manual profile and company research using LinkedIn to locate active executives, verify current roles, and structure clean prospect records.
+                            </p>
+                        </div>
+                        <button type="button" onclick="openServiceModal('LinkedIn Lead Research', 'Focused prospect discovery using LinkedIn profiles and company pages to map organizational roles and capture public business details cleanly.', ['Verified LinkedIn Profile URLs', 'Current Role & Tenure Check', 'Company LinkedIn Page & Sector', 'Location & Public Contact Details'])" class="inline-flex items-center gap-1.5 text-sm font-semibold text-brandBlue hover:text-brandPurple transition-colors group">
+                            <span>Learn More</span>
+                            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-card card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-lightBg text-brandBlue flex items-center justify-center mb-6">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-heading text-xl font-bold text-navy mb-3">3. Targeted Email List Building</h3>
+                            <p class="text-sm text-bodyText/85 leading-relaxed mb-6">
+                                Custom-built B2B contact lists organized by role, sector, and region so your outreach campaigns start with structured, relevant business contacts.
+                            </p>
+                        </div>
+                        <button type="button" onclick="openServiceModal('Targeted Email List Building', 'Custom contact lists built from scratch based on your niche criteria, structured with consistent columns for immediate CRM or email tool import.', ['Role-Specific Business Email Addresses', 'First Name, Last Name & Salutation Fields', 'Company Domain & Social Handles', 'Duplicate-Free CSV / Excel Delivery'])" class="inline-flex items-center gap-1.5 text-sm font-semibold text-brandBlue hover:text-brandPurple transition-colors group">
+                            <span>Learn More</span>
+                            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-card card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-lightBg text-brandPurple flex items-center justify-center mb-6">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <circle cx="11" cy="11" r="8"/><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-heading text-xl font-bold text-navy mb-3">4. Web Research</h3>
+                            <p class="text-sm text-bodyText/85 leading-relaxed mb-6">
+                                Thorough online investigation across business directories, company websites, and public databases to gather accurate market and company intelligence.
+                            </p>
+                        </div>
+                        <button type="button" onclick="openServiceModal('Web Research', 'Deep-dive manual internet research to collect specific business attributes, directory listings, competitor details, or regional market records.', ['Industry & Directory Sourcing', 'Company Offerings & Niche Tagging', 'Public Contact & Address Verification', 'Custom Research Notes Column'])" class="inline-flex items-center gap-1.5 text-sm font-semibold text-brandBlue hover:text-brandPurple transition-colors group">
+                            <span>Learn More</span>
+                            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-card card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-lightBg text-brandBlue flex items-center justify-center mb-6">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-heading text-xl font-bold text-navy mb-3">5. Data Entry & Data Mining</h3>
+                            <p class="text-sm text-bodyText/85 leading-relaxed mb-6">
+                                Accurate extraction and structured entry of business records from public sources, PDFs, directories, and websites into organized spreadsheets.
+                            </p>
+                        </div>
+                        <button type="button" onclick="openServiceModal('Data Entry & Data Mining', 'Systematic collection and manual entry of structured records from directories, documents, and web portals into clean master databases.', ['Structured Field Extraction', 'CRM & Spreadsheet Record Input', 'Consistent Naming & Address Standardization', 'Multi-Source Data Consolidation'])" class="inline-flex items-center gap-1.5 text-sm font-semibold text-brandBlue hover:text-brandPurple transition-colors group">
+                            <span>Learn More</span>
+                            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+
+                    <!-- Service 6 -->
+                    <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-card card-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-lightBg text-brandPurple flex items-center justify-center mb-6">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-heading text-xl font-bold text-navy mb-3">6. Data Cleaning & Excel Formatting</h3>
+                            <p class="text-sm text-bodyText/85 leading-relaxed mb-6">
+                                Deduplicate messy contact lists, standardize phone and address formats, fix broken columns, and deliver ready-to-use Excel or CSV files.
+                            </p>
+                        </div>
+                        <button type="button" onclick="openServiceModal('Data Cleaning & Excel Formatting', 'Transform raw or outdated spreadsheets into clean, standardized, and properly formatted Excel workbooks ready for immediate business use.', ['Duplicate Removal & Record Merging', 'Proper Case, Phone & URL Formatting', 'Missing Field Flagging & Enrichment', 'Clean XLSX, CSV & Google Sheets Output'])" class="inline-flex items-center gap-1.5 text-sm font-semibold text-brandBlue hover:text-brandPurple transition-colors group">
+                            <span>Learn More</span>
+                            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+
+                    <!-- Service 7 (Centered on Desktop) -->
+                    <div class="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-card card-hover flex flex-col justify-between md:col-span-2 lg:col-span-1 lg:col-start-2">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-lightBg text-brandBlue flex items-center justify-center mb-6">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path stroke-linecap="round" stroke-linejoin="round" d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-heading text-xl font-bold text-navy mb-3">7. Virtual Assistant Services</h3>
+                            <p class="text-sm text-bodyText/85 leading-relaxed mb-6">
+                                Reliable remote administrative support including CRM updates, prospect list maintenance, online research tasks, and recurring operational reporting.
+                            </p>
+                        </div>
+                        <button type="button" onclick="openServiceModal('Virtual Assistant Services', 'Dedicated back-office and research assistance to keep your daily administrative workflows, CRM records, and prospect lists organized.', ['CRM Data Entry & Contact Updates', 'Ongoing Prospect & Market Research', 'Spreadsheet Tracking & Admin Support', 'Flexible Project or Ongoing Collaboration'])" class="inline-flex items-center gap-1.5 text-sm font-semibold text-brandBlue hover:text-brandPurple transition-colors group">
+                            <span>Learn More</span>
+                            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Why Choose LeadNova Global -->
+        <section class="py-20 lg:py-24 bg-lightBg border-y border-slate-200/70">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mx-auto text-center mb-14">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-white text-brandPurple text-xs font-bold uppercase tracking-wider mb-3 shadow-sm">Why LeadNova Global</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy tracking-tight mb-4">
+                        Built on Precision, Structure, and Reliability
+                    </h2>
+                    <p class="text-base text-bodyText/85 leading-relaxed">
+                        We focus on practical execution—delivering clean, well-organized business data tailored to your exact project instructions.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Feature 1 -->
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl gradient-primary text-white flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-heading text-lg font-bold text-navy mb-1.5">Targeted Business Research</h3>
+                            <p class="text-sm text-bodyText/85 leading-relaxed">Every list is researched around your specific industry, job titles, company size, and target location.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl gradient-primary text-white flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-heading text-lg font-bold text-navy mb-1.5">Accurate Data Collection</h3>
+                            <p class="text-sm text-bodyText/85 leading-relaxed">Careful manual cross-checking of company websites and public profiles to keep records relevant and current.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl gradient-primary text-white flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-heading text-lg font-bold text-navy mb-1.5">Organized Excel Deliverables</h3>
+                            <p class="text-sm text-bodyText/85 leading-relaxed">Clean, duplicate-free Excel, CSV, or Google Sheets files structured for direct upload into your CRM.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 4 -->
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl gradient-primary text-white flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-heading text-lg font-bold text-navy mb-1.5">Industry-Specific Research</h3>
+                            <p class="text-sm text-bodyText/85 leading-relaxed">Tailored prospecting workflows for real estate firms, marketing agencies, consultants, and SMBs.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 5 -->
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl gradient-primary text-white flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-heading text-lg font-bold text-navy mb-1.5">Clear Communication</h3>
+                            <p class="text-sm text-bodyText/85 leading-relaxed">Direct updates, sample row approvals before full collection, and responsive support via Email or WhatsApp.</p>
+                        </div>
+                    </div>
+
+                    <!-- Feature 6 -->
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl gradient-primary text-white flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-heading text-lg font-bold text-navy mb-1.5">On-Time Delivery</h3>
+                            <p class="text-sm text-bodyText/85 leading-relaxed">Realistic project timelines established upfront so your sales and outreach schedules stay on track.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Work Process -->
+        <section id="process" class="py-20 lg:py-28 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mx-auto text-center mb-16">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-lightBg text-brandBlue text-xs font-bold uppercase tracking-wider mb-3">How We Work</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy tracking-tight mb-4">
+                        Our 4-Step Research & Delivery Process
+                    </h2>
+                    <p class="text-base text-bodyText/85 leading-relaxed">
+                        A transparent, step-by-step workflow designed to ensure your lead list matches your exact specifications before final handoff.
+                    </p>
+                </div>
+
+                <!-- Connected 4-Step Cards -->
+                <div class="relative grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Desktop Connecting Line -->
+                    <div class="hidden lg:block absolute top-12 left-[12%] right-[12%] h-0.5 bg-gradient-to-r from-brandBlue via-brandPurple to-brandBlue opacity-25"></div>
+
+                    <!-- Step 1 -->
+                    <div class="relative bg-white rounded-2xl p-7 border border-slate-200/90 shadow-card card-hover text-center">
+                        <div class="w-14 h-14 mx-auto rounded-2xl gradient-primary text-white font-heading font-extrabold text-lg flex items-center justify-center shadow-glow mb-5 relative z-10">
+                            01
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-brandBlue">Step 1</span>
+                        <h3 class="font-heading text-lg font-bold text-navy mt-1 mb-2.5">Understand Your Requirements</h3>
+                        <p class="text-sm text-bodyText/85 leading-relaxed">
+                            We review your target industry, geographic focus, decision-maker titles, and required spreadsheet columns.
+                        </p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="relative bg-white rounded-2xl p-7 border border-slate-200/90 shadow-card card-hover text-center">
+                        <div class="w-14 h-14 mx-auto rounded-2xl gradient-primary text-white font-heading font-extrabold text-lg flex items-center justify-center shadow-glow mb-5 relative z-10">
+                            02
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-brandPurple">Step 2</span>
+                        <h3 class="font-heading text-lg font-bold text-navy mt-1 mb-2.5">Research & Lead Collection</h3>
+                        <p class="text-sm text-bodyText/85 leading-relaxed">
+                            We source relevant companies and contacts across LinkedIn, company websites, and verified business directories.
+                        </p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="relative bg-white rounded-2xl p-7 border border-slate-200/90 shadow-card card-hover text-center">
+                        <div class="w-14 h-14 mx-auto rounded-2xl gradient-primary text-white font-heading font-extrabold text-lg flex items-center justify-center shadow-glow mb-5 relative z-10">
+                            03
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-brandBlue">Step 3</span>
+                        <h3 class="font-heading text-lg font-bold text-navy mt-1 mb-2.5">Data Verification & Cleaning</h3>
+                        <p class="text-sm text-bodyText/85 leading-relaxed">
+                            Every entry is checked for formatting consistency, duplicates are removed, and fields are standardized cleanly.
+                        </p>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="relative bg-white rounded-2xl p-7 border border-slate-200/90 shadow-card card-hover text-center">
+                        <div class="w-14 h-14 mx-auto rounded-2xl gradient-primary text-white font-heading font-extrabold text-lg flex items-center justify-center shadow-glow mb-5 relative z-10">
+                            04
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-brandPurple">Step 4</span>
+                        <h3 class="font-heading text-lg font-bold text-navy mt-1 mb-2.5">Final Delivery</h3>
+                        <p class="text-sm text-bodyText/85 leading-relaxed">
+                            You receive your organized Excel, CSV, or Google Sheets deliverable on schedule, ready for outreach or CRM import.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Portfolio Preview (Strictly Labeled Sample Project / Demo Data) -->
+        <section id="portfolio" class="py-20 lg:py-28 bg-lightBg border-y border-slate-200/70">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mx-auto text-center mb-14">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-white text-brandBlue text-xs font-bold uppercase tracking-wider mb-3 shadow-sm">Deliverable Previews</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy tracking-tight mb-4">
+                        Sample Project Structures & Demo Data
+                    </h2>
+                    <p class="text-base text-bodyText/85 leading-relaxed">
+                        Explore how our research spreadsheets are structured across key B2B categories. All examples below use demonstration placeholder records to illustrate our formatting standards.
+                    </p>
+                </div>
+
+                <!-- 4 Sample Project Categories -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    
+                    <!-- Sample 1: Real Estate Lead Generation -->
+                    <div class="bg-white rounded-2xl border border-slate-200/90 shadow-card overflow-hidden flex flex-col justify-between">
+                        <div class="p-7">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-bold">Sample Project • Demo Data</span>
+                                <span class="text-xs font-semibold text-slate-500">Target: US / Canada</span>
+                            </div>
+                            <h3 class="font-heading text-xl font-bold text-navy mb-2">Real Estate Lead Generation</h3>
+                            <p class="text-sm text-bodyText/85 leading-relaxed mb-5">
+                                Structured directory of residential and commercial real estate brokerages, managing brokers, and property agency owners.
+                            </p>
+                            <!-- Mini Demo Table -->
+                            <div class="rounded-xl border border-slate-200 overflow-x-auto bg-slate-50/60">
+                                <table class="w-full text-left text-xs">
+                                    <thead class="bg-slate-100 text-navy">
+                                        <tr>
+                                            <th class="py-2 px-3 font-semibold">Agency (Demo)</th>
+                                            <th class="py-2 px-3 font-semibold">Title</th>
+                                            <th class="py-2 px-3 font-semibold">Data Fields</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="divide-y divide-slate-200/70 bg-white">
+                                        <tr>
+                                            <td class="py-2 px-3 font-medium text-navy">Metro Skyline Realty [Sample]</td>
+                                            <td class="py-2 px-3 text-slate-600">Managing Broker</td>
+                                            <td class="py-2 px-3 text-brandBlue font-medium">Email, Phone, City, Web</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-2 px-3 font-medium text-navy">Harborview Properties [Sample]</td>
+                                            <td class="py-2 px-3 text-slate-600">Agency Founder</td>
+                                            <td class="py-2 px-3 text-brandBlue font-medium">Email, LinkedIn, State</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        <div class="px-7 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs text-slate-500">Format: Excel (.xlsx) / CSV</span>
+                            <button type="button" onclick="openSampleModal('Real Estate Lead Generation (Sample Project)', 'Demonstration layout showing how real estate brokerages and agency principals are organized for B2B outreach.', [
+                                ['Metro Skyline Realty (Sample)', 'Alex Morgan (Demo)', 'Managing Broker', 'alex@sample-metrorealty.example', 'Austin, TX, USA'],
+                                ['Harborview Properties (Sample)', 'Sarah Jenkins (Demo)', 'Agency Founder', 'sarah@sample-harborview.example', 'Toronto, ON, Canada'],
+                                ['Crestline Commercial Group (Sample)', 'David Miller (Demo)', 'Principal Partner', 'david@sample-crestline.example', 'Chicago, IL, USA']
+                            ])" class="text-xs font-bold text-brandBlue hover:text-brandPurple transition-colors">
+                                View Sample Sheet →
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Sample 2: Digital Marketing Agency Leads -->
+                    <div class="bg-white rounded-2xl border border-slate-200/90 shadow-card overflow-hidden flex flex-col justify-between">
+                        <div class="p-7">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-bold">Sample Project • Demo Data</span>
+                                <span class="text-xs font-semibold text-slate-500">Target: US / UK / AU</span>
+                            </div>
+                            <h3 class="font-heading text-xl font-bold text-navy mb-2">Digital Marketing Agency Leads</h3>
+                            <p class="text-sm text-bodyText/85 leading-relaxed mb-5">
+                                Targeted list of performance marketing, SEO, and creative agency founders for white-label partnerships and B2B SaaS outreach.
+                            </p>
+                            <!-- Mini Demo Table -->
+                            <div class="rounded-xl border border-slate-200 overflow-x-auto bg-slate-50/60">
+                                <table class="w-full text-left text-xs">
+                                    <thead class="bg-slate-100 text-navy">
+                                        <tr>
+                                            <th class="py-2 px-3 font-semibold">Agency (Demo)</th>
+                                            <th class="py-2 px-3 font-semibold">Title</th>
+                                            <th class="py-2 px-3 font-semibold">Data Fields</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="divide-y divide-slate-200/70 bg-white">
+                                        <tr>
+                                            <td class="py-2 px-3 font-medium text-navy">PixelCraft Digital [Sample]</td>
+                                            <td class="py-2 px-3 text-slate-600">Founder & CEO</td>
+                                            <td class="py-2 px-3 text-brandPurple font-medium">Work Email, Site, Niche</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-2 px-3 font-medium text-navy">NorthStar Growth [Sample]</td>
+                                            <td class="py-2 px-3 text-slate-600">Co-Founder</td>
+                                            <td class="py-2 px-3 text-brandPurple font-medium">Email, LinkedIn, Team Size</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        <div class="px-7 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs text-slate-500">Format: Excel (.xlsx) / Google Sheets</span>
+                            <button type="button" onclick="openSampleModal('Digital Marketing Agency Leads (Sample Project)', 'Demonstration sheet illustrating agency niche segmentation, founder details, and website attributes.', [
+                                ['PixelCraft Digital (Sample)', 'Hannah Clarke (Demo)', 'Founder & CEO', 'hannah@sample-pixelcraft.example', 'London, United Kingdom'],
+                                ['NorthStar Growth Lab (Sample)', 'Ryan Brooks (Demo)', 'Co-Founder', 'ryan@sample-northstar.example', 'Sydney, NSW, Australia'],
+                                ['Summit Search Studio (Sample)', 'Claire Bennett (Demo)', 'Managing Director', 'claire@sample-summit.example', 'New York, NY, USA']
+                            ])" class="text-xs font-bold text-brandBlue hover:text-brandPurple transition-colors">
+                                View Sample Sheet →
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Sample 3: Business Owner Research -->
+                    <div class="bg-white rounded-2xl border border-slate-200/90 shadow-card overflow-hidden flex flex-col justify-between">
+                        <div class="p-7">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-bold">Sample Project • Demo Data</span>
+                                <span class="text-xs font-semibold text-slate-500">Target: SMBs & Consultants</span>
+                            </div>
+                            <h3 class="font-heading text-xl font-bold text-navy mb-2">Business Owner Research</h3>
+                            <p class="text-sm text-bodyText/85 leading-relaxed mb-5">
+                                Direct owner and principal contact research for small and medium businesses across consulting, home services, and B2B sectors.
+                            </p>
+                            <!-- Mini Demo Table -->
+                            <div class="rounded-xl border border-slate-200 overflow-x-auto bg-slate-50/60">
+                                <table class="w-full text-left text-xs">
+                                    <thead class="bg-slate-100 text-navy">
+                                        <tr>
+                                            <th class="py-2 px-3 font-semibold">Company (Demo)</th>
+                                            <th class="py-2 px-3 font-semibold">Role</th>
+                                            <th class="py-2 px-3 font-semibold">Data Fields</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="divide-y divide-slate-200/70 bg-white">
+                                        <tr>
+                                            <td class="py-2 px-3 font-medium text-navy">Apex Advisory Group [Sample]</td>
+                                            <td class="py-2 px-3 text-slate-600">Owner / Principal</td>
+                                            <td class="py-2 px-3 text-brandBlue font-medium">Direct Email, Phone, Web</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-2 px-3 font-medium text-navy">Oakridge Logistics [Sample]</td>
+                                            <td class="py-2 px-3 text-slate-600">President</td>
+                                            <td class="py-2 px-3 text-brandBlue font-medium">Email, HQ Address, Sector</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        <div class="px-7 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs text-slate-500">Format: Excel (.xlsx) / CSV</span>
+                            <button type="button" onclick="openSampleModal('Business Owner Research (Sample Project)', 'Demonstration sheet showing SMB owner identification, company sector tagging, and structured contact fields.', [
+                                ['Apex Advisory Group (Sample)', 'Michael Foster (Demo)', 'Owner & Principal', 'm.foster@sample-apexadvisory.example', 'Dallas, TX, USA'],
+                                ['Oakridge Logistics Co. (Sample)', 'Laura Chen (Demo)', 'President', 'lchen@sample-oakridge.example', 'Vancouver, BC, Canada'],
+                                ['Bridgewater Consulting (Sample)', 'Oliver Wright (Demo)', 'Managing Partner', 'oliver@sample-bridgewater.example', 'Manchester, UK']
+                            ])" class="text-xs font-bold text-brandBlue hover:text-brandPurple transition-colors">
+                                View Sample Sheet →
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Sample 4: LinkedIn Prospect Research -->
+                    <div class="bg-white rounded-2xl border border-slate-200/90 shadow-card overflow-hidden flex flex-col justify-between">
+                        <div class="p-7">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-bold">Sample Project • Demo Data</span>
+                                <span class="text-xs font-semibold text-slate-500">Target: C-Suite & VPs</span>
+                            </div>
+                            <h3 class="font-heading text-xl font-bold text-navy mb-2">LinkedIn Prospect Research</h3>
+                            <p class="text-sm text-bodyText/85 leading-relaxed mb-5">
+                                Role-verified LinkedIn decision-maker lists organized with profile links, company pages, and business email fields for multi-channel outreach.
+                            </p>
+                            <!-- Mini Demo Table -->
+                            <div class="rounded-xl border border-slate-200 overflow-x-auto bg-slate-50/60">
+                                <table class="w-full text-left text-xs">
+                                    <thead class="bg-slate-100 text-navy">
+                                        <tr>
+                                            <th class="py-2 px-3 font-semibold">Prospect (Demo)</th>
+                                            <th class="py-2 px-3 font-semibold">Title</th>
+                                            <th class="py-2 px-3 font-semibold">Data Fields</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="divide-y divide-slate-200/70 bg-white">
+                                        <tr>
+                                            <td class="py-2 px-3 font-medium text-navy">Daniel Vance [Sample]</td>
+                                            <td class="py-2 px-3 text-slate-600">VP of Operations</td>
+                                            <td class="py-2 px-3 text-brandPurple font-medium">LinkedIn URL, Email, Co.</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-2 px-3 font-medium text-navy">Sophia Patel [Sample]</td>
+                                            <td class="py-2 px-3 text-slate-600">Head of Marketing</td>
+                                            <td class="py-2 px-3 text-brandPurple font-medium">LinkedIn URL, Email, Geo</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        <div class="px-7 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs text-slate-500">Format: Excel (.xlsx) / CSV</span>
+                            <button type="button" onclick="openSampleModal('LinkedIn Prospect Research (Sample Project)', 'Demonstration sheet showing LinkedIn decision-maker research fields including profile links and business contact columns.', [
+                                ['CloudScale Systems (Sample)', 'Daniel Vance (Demo)', 'VP of Operations', 'dvance@sample-cloudscale.example', 'Seattle, WA, USA'],
+                                ['Veloce SaaS Group (Sample)', 'Sophia Patel (Demo)', 'Head of Marketing', 'spatel@sample-veloce.example', 'Melbourne, VIC, Australia'],
+                                ['Kestrel Tech Partners (Sample)', 'Liam O’Connor (Demo)', 'Chief Executive Officer', 'liam@sample-kestrel.example', 'Toronto, ON, Canada']
+                            ])" class="text-xs font-bold text-brandBlue hover:text-brandPurple transition-colors">
+                                View Sample Sheet →
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. About Section -->
+        <section id="about" class="py-20 lg:py-28 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Left Column: Brand Story -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-lightBg text-brandBlue text-xs font-bold uppercase tracking-wider">About LeadNova Global</span>
+                        <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy tracking-tight leading-tight">
+                            Your Research Partner for Smarter Business Growth
+                        </h2>
+                        <p class="text-base sm:text-lg text-bodyText/90 leading-relaxed">
+                            LeadNova Global is a research-focused service brand dedicated to helping businesses identify relevant prospects and organize valuable business information. We focus on B2B lead generation, LinkedIn research, web research, and data management.
+                        </p>
+                        <p class="text-base text-bodyText/85 leading-relaxed">
+                            Whether you are a founder building an outbound sales pipeline, a marketing agency sourcing niche partners, or a real estate firm expanding local outreach, we deliver clean, structured spreadsheets tailored to your target criteria across the United States, United Kingdom, Canada, and Australia.
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                            <div class="p-4 rounded-xl bg-lightBg border border-slate-200/70">
+                                <p class="font-heading font-bold text-navy text-sm">Focused B2B Execution</p>
+                                <p class="text-xs text-bodyText/80 mt-1">Manual prospect verification and structured Excel deliverables without bloated overhead.</p>
+                            </div>
+                            <div class="p-4 rounded-xl bg-lightBg border border-slate-200/70">
+                                <p class="font-heading font-bold text-navy text-sm">International Reach</p>
+                                <p class="text-xs text-bodyText/80 mt-1">Supporting business owners, agencies, and consultants across North America, the UK, and Australia.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Founder Introduction Card -->
+                    <div class="lg:col-span-5">
+                        <div class="bg-lightBg rounded-3xl p-8 border border-slate-200/90 shadow-soft relative overflow-hidden">
+                            <div class="absolute top-0 right-0 w-32 h-32 gradient-primary opacity-10 rounded-bl-full"></div>
+                            
+                            <div class="flex items-center gap-4 mb-6">
+                                <!-- Monogram Avatar -->
+                                <div class="w-16 h-16 rounded-2xl gradient-primary text-white font-heading font-extrabold text-xl flex items-center justify-center shadow-md shrink-0">
+                                    MA
+                                </div>
+                                <div>
+                                    <span class="text-xs font-bold uppercase tracking-wider text-brandBlue">Leadership</span>
+                                    <h3 class="font-heading text-2xl font-extrabold text-navy">Martin Ashik</h3>
+                                    <p class="text-sm font-medium text-slate-600">Founder – LeadNova Global</p>
+                                </div>
+                            </div>
+
+                            <p class="text-sm text-bodyText/90 leading-relaxed mb-6">
+                                "Strong outreach begins with accurate, well-organized research. At LeadNova Global, our priority is understanding your exact target audience and delivering clean, dependable prospect lists that save your team hours of manual work."
+                            </p>
+
+                            <div class="pt-5 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-3">
+                                <a href="https://www.linkedin.com/in/martinashik" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-navy hover:text-brandBlue transition-colors">
+                                    <svg class="w-4 h-4 text-brandBlue" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                                    <span>Connect on LinkedIn</span>
+                                </a>
+                                <a href="#contact" class="text-sm font-bold text-brandPurple hover:underline">
+                                    Discuss a Project →
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. Contact Section -->
+        <section id="contact" class="py-20 lg:py-28 bg-lightBg border-t border-slate-200/70">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mx-auto text-center mb-16">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-white text-brandBlue text-xs font-bold uppercase tracking-wider mb-3 shadow-sm">Start a Conversation</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-navy tracking-tight mb-4">
+                        Get a Free Quote for Your Research Project
+                    </h2>
+                    <p class="text-base text-bodyText/85 leading-relaxed">
+                        Share your target industry, location, and required data fields. Reach out directly via Email, WhatsApp, or LinkedIn, or prepare your project brief below.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                    
+                    <!-- Left Column: Direct Contact Channels -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <div class="bg-navy text-white rounded-3xl p-8 shadow-soft">
+                            <h3 class="font-heading text-2xl font-bold text-white mb-2">Direct Contact</h3>
+                            <p class="text-sm text-slate-300 leading-relaxed mb-7">
+                                Prefer direct communication? Connect with us immediately using any of the channels below.
+                            </p>
+
+                            <div class="space-y-4 mb-8">
+                                <!-- Email Item -->
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 text-brandBlue">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-xs text-slate-400 uppercase font-semibold tracking-wider">Email</p>
+                                        <a href="mailto:ashikmondol10@gmail.com" class="text-sm font-medium text-white hover:text-brandBlue transition-colors break-all">ashikmondol10@gmail.com</a>
+                                    </div>
+                                </div>
+
+                                <!-- WhatsApp Item -->
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 text-emerald-400">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-xs text-slate-400 uppercase font-semibold tracking-wider">WhatsApp</p>
+                                        <a href="https://wa.me/8801629272027" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-white hover:text-emerald-400 transition-colors">+8801629272027</a>
+                                    </div>
+                                </div>
+
+                                <!-- LinkedIn Item -->
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 text-brandPurple">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-xs text-slate-400 uppercase font-semibold tracking-wider">LinkedIn</p>
+                                        <a href="https://www.linkedin.com/in/martinashik" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-white hover:text-brandBlue transition-colors break-all">linkedin.com/in/martinashik</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Action Buttons -->
+                            <div class="space-y-3">
+                                <a href="mailto:ashikmondol10@gmail.com?subject=Project%20Inquiry%20-%20LeadNova%20Global" class="w-full py-3.5 px-5 rounded-xl gradient-primary text-white font-semibold text-sm flex items-center justify-center gap-2 hover:opacity-95 transition-opacity shadow-md">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                                    <span>Email Us</span>
+                                </a>
+                                <a href="https://wa.me/8801629272027?text=Hello%20LeadNova%20Global%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20a%20research%20project." target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm flex items-center justify-center gap-2 transition-colors">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+                                    <span>Chat on WhatsApp</span>
+                                </a>
+                                <a href="https://www.linkedin.com/in/martinashik" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm flex items-center justify-center gap-2 transition-colors border border-white/15">
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                                    <span>Connect on LinkedIn</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Validated Project Inquiry Form -->
+                    <div class="lg:col-span-7">
+                        <div class="bg-white rounded-3xl p-8 sm:p-10 border border-slate-200/90 shadow-soft">
+                            <h3 class="font-heading text-2xl font-bold text-navy mb-2">Project Inquiry Form</h3>
+                            <p class="text-sm text-bodyText/80 mb-6">
+                                Complete the fields below to validate your project brief and launch your inquiry directly via your email client or WhatsApp.
+                            </p>
+
+                            <!-- Status Feedback Box -->
+                            <div id="form-feedback" class="hidden mb-6 p-4 rounded-xl text-sm font-medium" role="alert"></div>
+
+                            <form id="inquiry-form" novalidate class="space-y-5">
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                    <!-- Full Name -->
+                                    <div>
+                                        <label for="fullName" class="block text-xs font-bold uppercase tracking-wider text-navy mb-2">Full Name <span class="text-rose-500">*</span></label>
+                                        <input type="text" id="fullName" name="fullName" required placeholder="e.g., John Miller" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-navy focus:outline-none focus:ring-2 focus:ring-brandBlue focus:border-brandBlue transition-all">
+                                        <p id="error-fullName" class="hidden text-xs text-rose-600 mt-1">Please enter your full name.</p>
+                                    </div>
+
+                                    <!-- Business Email -->
+                                    <div>
+                                        <label for="businessEmail" class="block text-xs font-bold uppercase tracking-wider text-navy mb-2">Business Email <span class="text-rose-500">*</span></label>
+                                        <input type="email" id="businessEmail" name="businessEmail" required placeholder="e.g., john@company.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-navy focus:outline-none focus:ring-2 focus:ring-brandBlue focus:border-brandBlue transition-all">
+                                        <p id="error-businessEmail" class="hidden text-xs text-rose-600 mt-1">Please enter a valid business email address.</p>
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                    <!-- Company Name -->
+                                    <div>
+                                        <label for="companyName" class="block text-xs font-bold uppercase tracking-wider text-navy mb-2">Company Name <span class="text-rose-500">*</span></label>
+                                        <input type="text" id="companyName" name="companyName" required placeholder="e.g., Acme Consulting LLC" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-navy focus:outline-none focus:ring-2 focus:ring-brandBlue focus:border-brandBlue transition-all">
+                                        <p id="error-companyName" class="hidden text-xs text-rose-600 mt-1">Please enter your company or agency name.</p>
+                                    </div>
+
+                                    <!-- Service Required -->
+                                    <div>
+                                        <label for="serviceRequired" class="block text-xs font-bold uppercase tracking-wider text-navy mb-2">Service Required <span class="text-rose-500">*</span></label>
+                                        <select id="serviceRequired" name="serviceRequired" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-navy bg-white focus:outline-none focus:ring-2 focus:ring-brandBlue focus:border-brandBlue transition-all">
+                                            <option value="">Select a Service...</option>
+                                            <option value="B2B Lead Generation">B2B Lead Generation</option>
+                                            <option value="LinkedIn Lead Research">LinkedIn Lead Research</option>
+                                            <option value="Targeted Email List Building">Targeted Email List Building</option>
+                                            <option value="Web Research">Web Research</option>
+                                            <option value="Data Entry & Data Mining">Data Entry & Data Mining</option>
+                                            <option value="Data Cleaning & Excel Formatting">Data Cleaning & Excel Formatting</option>
+                                            <option value="Virtual Assistant Services">Virtual Assistant Services</option>
+                                        </select>
+                                        <p id="error-serviceRequired" class="hidden text-xs text-rose-600 mt-1">Please select the service you need.</p>
+                                    </div>
+                                </div>
+
+                                <!-- Project Details -->
+                                <div>
+                                    <label for="projectDetails" class="block text-xs font-bold uppercase tracking-wider text-navy mb-2">Project Details <span class="text-rose-500">*</span></label>
+                                    <textarea id="projectDetails" name="projectDetails" rows="4" required placeholder="Describe your target industry, country (US, UK, Canada, Australia), decision-maker titles, and estimated lead count..." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-navy focus:outline-none focus:ring-2 focus:ring-brandBlue focus:border-brandBlue transition-all"></textarea>
+                                    <p id="error-projectDetails" class="hidden text-xs text-rose-600 mt-1">Please provide brief details about your project requirements (at least 15 characters).</p>
+                                </div>
+
+                                <!-- Submit Actions (Honest Static Dispatch: Email or WhatsApp) -->
+                                <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                                    <button type="submit" data-channel="email" class="flex-1 gradient-primary text-white font-semibold py-3.5 px-6 rounded-xl shadow-glow hover:opacity-95 transition-all inline-flex items-center justify-center gap-2">
+                                        <span>Send Inquiry via Email</span>
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                                    </button>
+                                    <button type="button" id="submit-whatsapp-btn" class="flex-1 bg-navy hover:bg-slate-800 text-white font-semibold py-3.5 px-6 rounded-xl transition-all inline-flex items-center justify-center gap-2">
+                                        <span>Send via WhatsApp</span>
+                                    </button>
+                                </div>
+
+                                <!-- Transparent Static Hosting Note -->
+                                <p class="text-xs text-slate-500 leading-relaxed pt-1">
+                                    <strong>Static Site Dispatch:</strong> Because LeadNova Global is hosted as a fast static website on GitHub Pages without a paid backend server, submitting this form validates your details and opens your pre-filled message in your Email client or WhatsApp so your inquiry reaches us directly without data loss.
+                                </p>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 11. Footer -->
+    <footer class="bg-navy text-slate-300 pt-16 pb-10 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-slate-800">
+                
+                <!-- Brand & Description -->
+                <div class="lg:col-span-4 space-y-4">
+                    <a href="#home" class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-xl gradient-primary flex items-center justify-center text-white">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                <polyline points="2 17 12 22 22 17"></polyline>
+                                <polyline points="2 12 12 17 22 12"></polyline>
+                            </svg>
+                        </div>
+                        <span class="font-heading font-extrabold text-xl text-white tracking-tight">LeadNova Global</span>
+                    </a>
+                    <p class="text-sm text-slate-400 leading-relaxed max-w-sm">
+                        B2B Lead Generation & Virtual Assistant Agency helping businesses in the United States, United Kingdom, Canada, and Australia identify prospects and organize accurate business data.
+                    </p>
+                    <div class="pt-1">
+                        <a href="https://www.linkedin.com/in/martinashik" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-white/5 hover:bg-white/10 text-xs font-semibold text-white transition-colors">
+                            <svg class="w-4 h-4 text-brandBlue" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                            <span>LinkedIn Profile</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Navigation -->
+                <div class="lg:col-span-2 space-y-3">
+                    <h4 class="font-heading text-sm font-bold uppercase tracking-wider text-white">Navigation</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="text-slate-400 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#services" class="text-slate-400 hover:text-white transition-colors">Services</a></li>
+                        <li><a href="#portfolio" class="text-slate-400 hover:text-white transition-colors">Portfolio</a></li>
+                        <li><a href="#about" class="text-slate-400 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#process" class="text-slate-400 hover:text-white transition-colors">Our Process</a></li>
+                        <li><a href="#contact" class="text-slate-400 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="lg:col-span-3 space-y-3">
+                    <h4 class="font-heading text-sm font-bold uppercase tracking-wider text-white">Services</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#services" class="text-slate-400 hover:text-white transition-colors">B2B Lead Generation</a></li>
+                        <li><a href="#services" class="text-slate-400 hover:text-white transition-colors">LinkedIn Lead Research</a></li>
+                        <li><a href="#services" class="text-slate-400 hover:text-white transition-colors">Targeted Email List Building</a></li>
+                        <li><a href="#services" class="text-slate-400 hover:text-white transition-colors">Web Research & Data Mining</a></li>
+                        <li><a href="#services" class="text-slate-400 hover:text-white transition-colors">Data Cleaning & Excel Formatting</a></li>
+                        <li><a href="#services" class="text-slate-400 hover:text-white transition-colors">Virtual Assistant Services</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="lg:col-span-3 space-y-3">
+                    <h4 class="font-heading text-sm font-bold uppercase tracking-wider text-white">Contact Information</h4>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li>
+                            <span class="block text-xs text-slate-500 uppercase">Email</span>
+                            <a href="mailto:ashikmondol10@gmail.com" class="text-slate-300 hover:text-white transition-colors break-all">ashikmondol10@gmail.com</a>
+                        </li>
+                        <li>
+                            <span class="block text-xs text-slate-500 uppercase">WhatsApp</span>
+                            <a href="https://wa.me/8801629272027" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-white transition-colors">+8801629272027</a>
+                        </li>
+                        <li>
+                            <span class="block text-xs text-slate-500 uppercase">LinkedIn</span>
+                            <a href="https://www.linkedin.com/in/martinashik" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-white transition-colors">linkedin.com/in/martinashik</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Copyright Notice -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; <span id="current-year">2026</span> LeadNova Global. All rights reserved.</p>
+                <p>Founded by Martin Ashik • B2B Lead Generation & Virtual Assistant Services</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Service Details Modal -->
+    <div id="service-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy/60 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="bg-white rounded-2xl max-w-lg w-full p-7 shadow-2xl border border-slate-200 relative">
+            <button type="button" onclick="closeModal('service-modal')" class="absolute top-5 right-5 p-2 rounded-lg text-slate-400 hover:text-navy hover:bg-lightBg" aria-label="Close modal">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+            <span class="inline-block px-3 py-1 rounded-full bg-lightBg text-brandBlue text-xs font-bold uppercase tracking-wider mb-3">Service Deliverable Scope</span>
+            <h3 id="modal-title" class="font-heading text-2xl font-extrabold text-navy mb-3"></h3>
+            <p id="modal-desc" class="text-sm text-bodyText/90 leading-relaxed mb-5"></p>
+            <div class="bg-lightBg rounded-xl p-4 mb-6">
+                <p class="text-xs font-bold uppercase tracking-wider text-navy mb-2.5">Typical Spreadsheet Columns Included:</p>
+                <ul id="modal-list" class="space-y-2 text-sm text-bodyText"></ul>
+            </div>
+            <div class="flex justify-end gap-3">
+                <button type="button" onclick="closeModal('service-modal')" class="px-5 py-2.5 rounded-xl border border-slate-200 text-sm font-semibold text-navy hover:bg-slate-50">Close</button>
+                <a id="modal-quote-btn" href="#contact" onclick="selectServiceFromModal()" class="gradient-primary text-white text-sm font-semibold px-6 py-2.5 rounded-xl shadow-md">Request a Quote</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sample Project Demo Sheet Modal -->
+    <div id="sample-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy/60 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="sample-modal-title">
+        <div class="bg-white rounded-2xl max-w-3xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative">
+            <button type="button" onclick="closeModal('sample-modal')" class="absolute top-5 right-5 p-2 rounded-lg text-slate-400 hover:text-navy hover:bg-lightBg" aria-label="Close sample modal">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+            <span class="inline-block px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-bold mb-2">Sample Project • Demonstration Placeholder Data</span>
+            <h3 id="sample-modal-title" class="font-heading text-2xl font-extrabold text-navy mb-2"></h3>
+            <p id="sample-modal-desc" class="text-sm text-bodyText/85 mb-5"></p>
+            <div class="overflow-x-auto rounded-xl border border-slate-200 mb-6">
+                <table class="w-full text-left text-xs">
+                    <thead class="bg-navy text-white">
+                        <tr>
+                            <th class="py-3 px-3.5 font-semibold">Company Name</th>
+                            <th class="py-3 px-3.5 font-semibold">Contact Name</th>
+                            <th class="py-3 px-3.5 font-semibold">Role / Title</th>
+                            <th class="py-3 px-3.5 font-semibold">Business Email (Demo)</th>
+                            <th class="py-3 px-3.5 font-semibold">Location</th>
+                        </tr>
+                    </thead>
+                    <tbody id="sample-modal-tbody" class="divide-y divide-slate-200 bg-white"></tbody>
+                </table>
+            </div>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <p class="text-xs text-slate-500">Note: All names, companies, and emails above are fictional sample placeholders for format demonstration.</p>
+                <a href="#contact" onclick="closeModal('sample-modal')" class="gradient-primary text-white text-sm font-semibold px-6 py-2.5 rounded-xl text-center shrink-0">Request Custom Sample</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Vanilla JavaScript for Interactivity, Modals & Form Validation -->
+    <script>
+        // Set dynamic year
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('icon-open');
+        const iconClose = document.getElementById('icon-close');
+
+        mobileBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            mobileMenu.classList.toggle('hidden');
+            iconOpen.classList.toggle('hidden', !isHidden);
+            iconClose.classList.toggle('hidden', isHidden);
+            mobileBtn.setAttribute('aria-expanded', String(isHidden));
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                iconOpen.classList.remove('hidden');
+                iconClose.classList.add('hidden');
+                mobileBtn.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        // Sticky Navbar subtle shadow on scroll
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 12) {
+                navbar.classList.add('shadow-md');
+            } else {
+                navbar.classList.remove('shadow-md');
+            }
+        });
+
+        // Service Modal Logic
+        let currentSelectedService = '';
+        function openServiceModal(title, description, items) {
+            currentSelectedService = title;
+            document.getElementById('modal-title').textContent = title;
+            document.getElementById('modal-desc').textContent = description;
+            const listEl = document.getElementById('modal-list');
+            listEl.innerHTML = '';
+            items.forEach(item => {
+                const li = document.createElement('li');
+                li.className = 'flex items-center gap-2';
+                li.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-brandBlue shrink-0"></span><span>${item}</span>`;
+                listEl.appendChild(li);
+            });
+            const modal = document.getElementById('service-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function selectServiceFromModal() {
+            closeModal('service-modal');
+            const selectEl = document.getElementById('serviceRequired');
+            if (selectEl && currentSelectedService) {
+                selectEl.value = currentSelectedService;
+            }
+        }
+
+        // Sample Project Modal Logic
+        function openSampleModal(title, description, rows) {
+            document.getElementById('sample-modal-title').textContent = title;
+            document.getElementById('sample-modal-desc').textContent = description;
+            const tbody = document.getElementById('sample-modal-tbody');
+            tbody.innerHTML = '';
+            rows.forEach(row => {
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td class="py-2.5 px-3.5 font-medium text-navy">${row[0]}</td>
+                    <td class="py-2.5 px-3.5 text-slate-700">${row[1]}</td>
+                    <td class="py-2.5 px-3.5 text-slate-600">${row[2]}</td>
+                    <td class="py-2.5 px-3.5 text-brandBlue font-mono text-[11px]">${row[3]}</td>
+                    <td class="py-2.5 px-3.5 text-slate-600">${row[4]}</td>
+                `;
+                tbody.appendChild(tr);
+            });
+            const modal = document.getElementById('sample-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Close modals on backdrop click or Escape key
+        ['service-modal', 'sample-modal'].forEach(id => {
+            const el = document.getElementById(id);
+            el.addEventListener('click', (e) => {
+                if (e.target === el) closeModal(id);
+            });
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeModal('service-modal');
+                closeModal('sample-modal');
+            }
+        });
+
+        // Form Validation & Direct Dispatch (Email or WhatsApp)
+        const form = document.getElementById('inquiry-form');
+        const feedbackEl = document.getElementById('form-feedback');
+        const whatsappBtn = document.getElementById('submit-whatsapp-btn');
+
+        function validateForm() {
+            let isValid = true;
+            const fullName = document.getElementById('fullName');
+            const businessEmail = document.getElementById('businessEmail');
+            const companyName = document.getElementById('companyName');
+            const serviceRequired = document.getElementById('serviceRequired');
+            const projectDetails = document.getElementById('projectDetails');
+
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            const checks = [
+                { el: fullName, err: 'error-fullName', valid: fullName.value.trim().length >= 2 },
+                { el: businessEmail, err: 'error-businessEmail', valid: emailRegex.test(businessEmail.value.trim()) },
+                { el: companyName, err: 'error-companyName', valid: companyName.value.trim().length >= 2 },
+                { el: serviceRequired, err: 'error-serviceRequired', valid: serviceRequired.value.trim() !== '' },
+                { el: projectDetails, err: 'error-projectDetails', valid: projectDetails.value.trim().length >= 15 }
+            ];
+
+            checks.forEach(item => {
+                const errEl = document.getElementById(item.err);
+                if (!item.valid) {
+                    isValid = false;
+                    item.el.classList.add('border-rose-500');
+                    errEl.classList.remove('hidden');
+                } else {
+                    item.el.classList.remove('border-rose-500');
+                    errEl.classList.add('hidden');
+                }
+            });
+
+            if (!isValid) {
+                feedbackEl.className = 'mb-6 p-4 rounded-xl text-sm font-medium bg-rose-50 border border-rose-200 text-rose-800 block';
+                feedbackEl.textContent = 'Please complete all required fields highlighted in red before sending your inquiry.';
+            } else {
+                feedbackEl.classList.add('hidden');
+            }
+
+            return isValid;
+        }
+
+        function getFormattedMessage() {
+            const fullName = document.getElementById('fullName').value.trim();
+            const businessEmail = document.getElementById('businessEmail').value.trim();
+            const companyName = document.getElementById('companyName').value.trim();
+            const serviceRequired = document.getElementById('serviceRequired').value.trim();
+            const projectDetails = document.getElementById('projectDetails').value.trim();
+
+            return {
+                subject: `New Quote Request: ${serviceRequired} - ${companyName}`,
+                body: `Hello LeadNova Global,\n\nI would like to request a quote for a research project:\n\n- Full Name: ${fullName}\n- Business Email: ${businessEmail}\n- Company Name: ${companyName}\n- Service Required: ${serviceRequired}\n- Project Details:\n${projectDetails}\n\nBest regards,\n${fullName}`
+            };
+        }
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            if (!validateForm()) return;
+
+            const msg = getFormattedMessage();
+            feedbackEl.className = 'mb-6 p-4 rounded-xl text-sm font-medium bg-emerald-50 border border-emerald-200 text-emerald-800 block';
+            feedbackEl.textContent = 'Project details validated! Opening your default email client addressed to ashikmondol10@gmail.com...';
+
+            const mailtoUrl = `mailto:ashikmondol10@gmail.com?subject=${encodeURIComponent(msg.subject)}&body=${encodeURIComponent(msg.body)}`;
+            window.location.href = mailtoUrl;
+        });
+
+        whatsappBtn.addEventListener('click', () => {
+            if (!validateForm()) return;
+
+            const msg = getFormattedMessage();
+            feedbackEl.className = 'mb-6 p-4 rounded-xl text-sm font-medium bg-emerald-50 border border-emerald-200 text-emerald-800 block';
+            feedbackEl.textContent = 'Project details validated! Opening WhatsApp chat with LeadNova Global (+8801629272027)...';
+
+            const waUrl = `https://wa.me/8801629272027?text=${encodeURIComponent(msg.body)}`;
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
+        });
+    </script>
+</body>
+</html>
